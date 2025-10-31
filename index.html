@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learn UI/UX — Free Interactive Course</title>
+  <meta name="description" content="Learn UI/UX design with free interactive lessons, quizzes, and practice tools. Start your journey to become a UI/UX designer!" />
+  <meta name="keywords" content="UI design, UX design, learn UI, learn UX, user interface, user experience, free course, beginner, interactive, web design" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourdomain.com/" />
+  <meta property="og:title" content="Learn UI/UX — Free Interactive Course" />
+  <meta property="og:description" content="Learn UI/UX design with free interactive lessons, quizzes, and practice tools. Start your journey to become a UI/UX designer!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:image" content="https://yourdomain.com/og-image.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Learn UI/UX</h1>
+      <nav>
+        <button id="nav-lessons" class="nav-btn">Lessons</button>
+        <button id="nav-practice" class="nav-btn">Practice</button>
+        <button id="nav-quiz" class="nav-btn">Quiz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Practical, hands-on UI & UX basics</h2>
+      <p>Learn the principles, analyze patterns, then build and test simple interfaces.</p>
+      <div class="cta-row">
+        <button id="start-lessons">Start Lessons</button>
+        <button id="start-practice">Try Practice</button>
+      </div>
+    </section>
+
+    <section id="lessons" class="panel">
+      <h3>Lessons</h3>
+      <p class="muted">Click a lesson to open details and examples.</p>
+      <div id="lesson-list" class="cards"></div>
+      <div id="lesson-view" class="lesson-view hidden">
+        <button id="close-lesson" class="small">Close</button>
+        <h4 id="lesson-title"></h4>
+        <div id="lesson-content"></div>
+        <div id="lesson-examples"></div>
+      </div>
+    </section>
+
+    <section id="practice" class="panel hidden">
+      <h3>Practice: Quick Layout Builder</h3>
+      <p class="muted">Drag patterns into the canvas to compose a simple UI. Inspect accessibility tips.</p>
+      <div class="practice-area">
+        <div class="toolbox">
+          <div class="tool" draggable="true" data-type="header">Header</div>
+          <div class="tool" draggable="true" data-type="card">Card</div>
+          <div class="tool" draggable="true" data-type="button">Button</div>
+          <div class="tool" draggable="true" data-type="image">Image</div>
+        </div>
+        <div id="canvas" class="canvas" aria-label="Design canvas" tabindex="0">
+          <p class="canvas-hint">Drop components here</p>
+        </div>
+      </div>
+      <div class="practice-actions">
+        <button id="clear-canvas">Clear</button>
+        <button id="save-canvas">Save</button>
+      </div>
+    </section>
+
+    <section id="quiz" class="panel hidden">
+      <h3>Quick Quiz</h3>
+      <div id="quiz-area"></div>
+      <div id="quiz-result" class="hidden"></div>
+    </section>
+
+    <section id="resources" class="panel">
+      <h3>Resources</h3>
+      <ul>
+        <li>Design principles: hierarchy, affordance, feedback</li>
+        <li>Pattern libraries: study existing apps</li>
+        <li>Accessibility basics: contrast, keyboard, alt text</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Built for learning. Progress saved locally.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

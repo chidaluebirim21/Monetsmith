@@ -1,0 +1,39 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#2563eb;
+  --shadow: 0 6px 18px rgba(30,41,59,0.08);
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:#0f172a}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{margin:0;font-size:20px}
+.nav-btn{background:none;border:0;padding:8px 12px;border-radius:6px;cursor:pointer}
+.nav-btn:hover{background:#f1f5f9}
+.hero{background:linear-gradient(90deg, rgba(37,99,235,0.06), transparent);padding:28px;border-radius:10px;margin:18px 0}
+.hero h2{margin:0 0 8px}
+.cta-row button{margin-right:8px;padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+.panel{background:var(--card);padding:18px;border-radius:10px;box-shadow:var(--shadow);margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.card{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);cursor:pointer;border:1px solid #eef2ff}
+.card h4{margin:0 0 6px}
+.small{font-size:13px;padding:6px 8px}
+.hidden{display:none}
+.lesson-view{margin-top:12px;padding:12px;background:#fcfcff;border-radius:8px}
+.practice-area{display:flex;gap:12px;align-items:flex-start}
+.toolbox{width:180px;padding:12px;border-radius:8px;background:#fff;border:1px dashed #dbeafe}
+.tool{padding:10px;margin-bottom:8px;border-radius:8px;background:#fff;border:1px solid #eef2ff;cursor:grab}
+.canvas{flex:1;min-height:220px;padding:12px;border-radius:8px;background:#fff;border:2px dashed #e6eefc;display:flex;flex-direction:column;gap:8px}
+.canvas .canvas-hint{color:var(--muted);}
+.component{padding:8px;border-radius:6px;background:linear-gradient(180deg,#fff,#fafcff);border:1px solid #eef3ff}
+.practice-actions{margin-top:10px}
+button{font-family:inherit}
+#quiz-area{padding:12px}
+.question{margin-bottom:12px}
+.options{display:flex;flex-direction:column;gap:8px}
+.option{padding:8px;border-radius:8px;background:#fff;border:1px solid #e6eefc;cursor:pointer}
+.option.selected{outline:2px solid var(--accent)}
+@media (max-width:720px){.practice-area{flex-direction:column}.toolbox{width:100%}}
